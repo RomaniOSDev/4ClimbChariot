@@ -1,0 +1,614 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		308A9B2130C5CF4600ABA842 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 308A9B1130C5CF4600ABA842 /* AppDelegate.swift */; };
+		308A9B2230C5CF4600ABA842 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 308A9B1230C5CF4600ABA842 /* SceneDelegate.swift */; };
+		308A9B2330C5CF4600ABA842 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 308A9B1330C5CF4600ABA842 /* ViewController.swift */; };
+		308A9B2430C5CF4600ABA842 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 308A9B1430C5CF4600ABA842 /* ContentView.swift */; };
+		308A9B2530C5CF4600ABA842 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B1530C5CF4600ABA842 /* Assets.xcassets */; };
+		308A9B2630C5CF4600ABA842 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B1730C5CF4600ABA842 /* LaunchScreen.storyboard */; };
+		308A9B2730C5CF4600ABA842 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B1930C5CF4600ABA842 /* Main.storyboard */; };
+		71A2C1013136AB0011990001 /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A2C0013136AB0011990001 /* AppLinks.swift */; };
+		71A2C1023136AB0011990001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A2C0023136AB0011990001 /* SettingsView.swift */; };
+		71A2C1033136AB0011990001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A2C0033136AB0011990001 /* OnboardingView.swift */; };
+		C4B1100130C5CF4600ABA101 /* OlympusPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000130C5CF4600ABA101 /* OlympusPalette.swift */; };
+		C4B1100230C5CF4600ABA101 /* ScreenChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000230C5CF4600ABA101 /* ScreenChrome.swift */; };
+		C4B1100330C5CF4600ABA101 /* StageCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000330C5CF4600ABA101 /* StageCatalog.swift */; };
+		C4B1100430C5CF4600ABA101 /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000430C5CF4600ABA101 /* ProgressStore.swift */; };
+		C4B1100530C5CF4600ABA101 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000530C5CF4600ABA101 /* HomeView.swift */; };
+		C4B1100630C5CF4600ABA101 /* LoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000630C5CF4600ABA101 /* LoreView.swift */; };
+		C4B1100730C5CF4600ABA101 /* StageMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000730C5CF4600ABA101 /* StageMapView.swift */; };
+		C4B1100830C5CF4600ABA101 /* UpgradesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000830C5CF4600ABA101 /* UpgradesView.swift */; };
+		C4B1100930C5CF4600ABA101 /* DriveSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000930C5CF4600ABA101 /* DriveSession.swift */; };
+		C4B1100A30C5CF4600ABA101 /* TerrainBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000A30C5CF4600ABA101 /* TerrainBuilder.swift */; };
+		C4B1100C30C5CF4600ABA101 /* ChariotScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000C30C5CF4600ABA101 /* ChariotScene.swift */; };
+		C4B1100D30C5CF4600ABA101 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000D30C5CF4600ABA101 /* GameView.swift */; };
+		C4B1100E30C5CF4600ABA101 /* ChariotArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000E30C5CF4600ABA101 /* ChariotArt.swift */; };
+		C4B1100F30C5CF4600ABA101 /* ChariotConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1000F30C5CF4600ABA101 /* ChariotConfig.swift */; };
+		C4B1101030C5CF4600ABA101 /* BikeSim.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1001030C5CF4600ABA101 /* BikeSim.swift */; };
+		C4B1101130C5CF4600ABA101 /* BikeConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1001130C5CF4600ABA101 /* BikeConfig.swift */; };
+		C4B1101230C5CF4600ABA101 /* BikeState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1001230C5CF4600ABA101 /* BikeState.swift */; };
+		C4B1101330C5CF4600ABA101 /* Boosts.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1001330C5CF4600ABA101 /* Boosts.swift */; };
+		C4B1101430C5CF4600ABA101 /* PedalRamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1001430C5CF4600ABA101 /* PedalRamp.swift */; };
+		C4B1101530C5CF4600ABA101 /* SurfaceGrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1001530C5CF4600ABA101 /* SurfaceGrip.swift */; };
+		C4B1101630C5CF4600ABA101 /* TrackArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1001630C5CF4600ABA101 /* TrackArt.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		308A9B0A30C5CF4600ABA842 /* 4ClimbChariot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 4ClimbChariot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		308A9B1130C5CF4600ABA842 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		308A9B1230C5CF4600ABA842 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		308A9B1330C5CF4600ABA842 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		308A9B1430C5CF4600ABA842 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		308A9B1530C5CF4600ABA842 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		308A9B1630C5CF4600ABA842 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		308A9B1830C5CF4600ABA842 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		308A9B1A30C5CF4600ABA842 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		3C8D6F68EB2E819127C0D087 /* Pods-4ClimbChariot.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-4ClimbChariot.release.xcconfig"; path = "Target Support Files/Pods-4ClimbChariot/Pods-4ClimbChariot.release.xcconfig"; sourceTree = "<group>"; };
+		5E8A4835E950EC0140059857 /* Pods-4ClimbChariot.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-4ClimbChariot.debug.xcconfig"; path = "Target Support Files/Pods-4ClimbChariot/Pods-4ClimbChariot.debug.xcconfig"; sourceTree = "<group>"; };
+		71A2C0013136AB0011990001 /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
+		71A2C0023136AB0011990001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		71A2C0033136AB0011990001 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		C4B1000130C5CF4600ABA101 /* OlympusPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OlympusPalette.swift; sourceTree = "<group>"; };
+		C4B1000230C5CF4600ABA101 /* ScreenChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenChrome.swift; sourceTree = "<group>"; };
+		C4B1000330C5CF4600ABA101 /* StageCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageCatalog.swift; sourceTree = "<group>"; };
+		C4B1000430C5CF4600ABA101 /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
+		C4B1000530C5CF4600ABA101 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		C4B1000630C5CF4600ABA101 /* LoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoreView.swift; sourceTree = "<group>"; };
+		C4B1000730C5CF4600ABA101 /* StageMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StageMapView.swift; sourceTree = "<group>"; };
+		C4B1000830C5CF4600ABA101 /* UpgradesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpgradesView.swift; sourceTree = "<group>"; };
+		C4B1000930C5CF4600ABA101 /* DriveSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveSession.swift; sourceTree = "<group>"; };
+		C4B1000A30C5CF4600ABA101 /* TerrainBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerrainBuilder.swift; sourceTree = "<group>"; };
+		C4B1000C30C5CF4600ABA101 /* ChariotScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChariotScene.swift; sourceTree = "<group>"; };
+		C4B1000D30C5CF4600ABA101 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		C4B1000E30C5CF4600ABA101 /* ChariotArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChariotArt.swift; sourceTree = "<group>"; };
+		C4B1000F30C5CF4600ABA101 /* ChariotConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChariotConfig.swift; sourceTree = "<group>"; };
+		C4B1001030C5CF4600ABA101 /* BikeSim.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BikeSim.swift; sourceTree = "<group>"; };
+		C4B1001130C5CF4600ABA101 /* BikeConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BikeConfig.swift; sourceTree = "<group>"; };
+		C4B1001230C5CF4600ABA101 /* BikeState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BikeState.swift; sourceTree = "<group>"; };
+		C4B1001330C5CF4600ABA101 /* Boosts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Boosts.swift; sourceTree = "<group>"; };
+		C4B1001430C5CF4600ABA101 /* PedalRamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PedalRamp.swift; sourceTree = "<group>"; };
+		C4B1001530C5CF4600ABA101 /* SurfaceGrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurfaceGrip.swift; sourceTree = "<group>"; };
+		C4B1001630C5CF4600ABA101 /* TrackArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackArt.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		308A9B3230C5CF4600ABA842 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		308A9B0230C5CF4600ABA842 = {
+			isa = PBXGroup;
+			children = (
+				308A9B0330C5CF4600ABA842 /* 4ClimbChariot */,
+				308A9B0430C5CF4600ABA842 /* Frameworks */,
+				308A9B0530C5CF4600ABA842 /* Products */,
+				A9437F35A73977AB7994D761 /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		308A9B0330C5CF4600ABA842 /* 4ClimbChariot */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1200130C5CF4600ABA101 /* App */,
+				C4B1200230C5CF4600ABA101 /* Design */,
+				C4B1200330C5CF4600ABA101 /* Domain */,
+				C4B1200430C5CF4600ABA101 /* Features */,
+				308A9B1130C5CF4600ABA842 /* AppDelegate.swift */,
+				308A9B1230C5CF4600ABA842 /* SceneDelegate.swift */,
+				308A9B1330C5CF4600ABA842 /* ViewController.swift */,
+				308A9B1530C5CF4600ABA842 /* Assets.xcassets */,
+				308A9B1730C5CF4600ABA842 /* LaunchScreen.storyboard */,
+				308A9B1930C5CF4600ABA842 /* Main.storyboard */,
+				308A9B1630C5CF4600ABA842 /* Info.plist */,
+			);
+			path = 4ClimbChariot;
+			sourceTree = "<group>";
+		};
+		308A9B0430C5CF4600ABA842 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		308A9B0530C5CF4600ABA842 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				308A9B0A30C5CF4600ABA842 /* 4ClimbChariot.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A9437F35A73977AB7994D761 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5E8A4835E950EC0140059857 /* Pods-4ClimbChariot.debug.xcconfig */,
+				3C8D6F68EB2E819127C0D087 /* Pods-4ClimbChariot.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		C4B1200130C5CF4600ABA101 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				308A9B1430C5CF4600ABA842 /* ContentView.swift */,
+				71A2C0033136AB0011990001 /* OnboardingView.swift */,
+				71A2C0023136AB0011990001 /* SettingsView.swift */,
+				71A2C0013136AB0011990001 /* AppLinks.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C4B1200230C5CF4600ABA101 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1000130C5CF4600ABA101 /* OlympusPalette.swift */,
+				C4B1000230C5CF4600ABA101 /* ScreenChrome.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		C4B1200330C5CF4600ABA101 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1000330C5CF4600ABA101 /* StageCatalog.swift */,
+				C4B1000430C5CF4600ABA101 /* ProgressStore.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		C4B1200430C5CF4600ABA101 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1200530C5CF4600ABA101 /* Home */,
+				C4B1200630C5CF4600ABA101 /* Lore */,
+				C4B1200730C5CF4600ABA101 /* Map */,
+				C4B1200830C5CF4600ABA101 /* Upgrades */,
+				C4B1200930C5CF4600ABA101 /* Game */,
+				C4B1200A30C5CF4600ABA101 /* Physics */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		C4B1200530C5CF4600ABA101 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1000530C5CF4600ABA101 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		C4B1200630C5CF4600ABA101 /* Lore */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1000630C5CF4600ABA101 /* LoreView.swift */,
+			);
+			path = Lore;
+			sourceTree = "<group>";
+		};
+		C4B1200730C5CF4600ABA101 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1000730C5CF4600ABA101 /* StageMapView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		C4B1200830C5CF4600ABA101 /* Upgrades */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1000830C5CF4600ABA101 /* UpgradesView.swift */,
+			);
+			path = Upgrades;
+			sourceTree = "<group>";
+		};
+		C4B1200930C5CF4600ABA101 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1000930C5CF4600ABA101 /* DriveSession.swift */,
+				C4B1000A30C5CF4600ABA101 /* TerrainBuilder.swift */,
+				C4B1000E30C5CF4600ABA101 /* ChariotArt.swift */,
+				C4B1001630C5CF4600ABA101 /* TrackArt.swift */,
+				C4B1000C30C5CF4600ABA101 /* ChariotScene.swift */,
+				C4B1000D30C5CF4600ABA101 /* GameView.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		C4B1200A30C5CF4600ABA101 /* Physics */ = {
+			isa = PBXGroup;
+			children = (
+				C4B1000F30C5CF4600ABA101 /* ChariotConfig.swift */,
+				C4B1001030C5CF4600ABA101 /* BikeSim.swift */,
+				C4B1001130C5CF4600ABA101 /* BikeConfig.swift */,
+				C4B1001230C5CF4600ABA101 /* BikeState.swift */,
+				C4B1001330C5CF4600ABA101 /* Boosts.swift */,
+				C4B1001430C5CF4600ABA101 /* PedalRamp.swift */,
+				C4B1001530C5CF4600ABA101 /* SurfaceGrip.swift */,
+			);
+			path = Physics;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		308A9B0930C5CF4600ABA842 /* 4ClimbChariot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 308A9B4130C5CF4600ABA842 /* Build configuration list for PBXNativeTarget "4ClimbChariot" */;
+			buildPhases = (
+				26C0002FAB29C3539F7D1CDD /* [CP] Check Pods Manifest.lock */,
+				308A9B3130C5CF4600ABA842 /* Sources */,
+				308A9B3230C5CF4600ABA842 /* Frameworks */,
+				308A9B3330C5CF4600ABA842 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = 4ClimbChariot;
+			productName = 4ClimbChariot;
+			productReference = 308A9B0A30C5CF4600ABA842 /* 4ClimbChariot.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		308A9B0130C5CF4600ABA842 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					308A9B0930C5CF4600ABA842 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 308A9B4230C5CF4600ABA842 /* Build configuration list for PBXProject "4ClimbChariot" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 308A9B0230C5CF4600ABA842;
+			productRefGroup = 308A9B0530C5CF4600ABA842 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				308A9B0930C5CF4600ABA842 /* 4ClimbChariot */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		308A9B3330C5CF4600ABA842 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				308A9B2530C5CF4600ABA842 /* Assets.xcassets in Resources */,
+				308A9B2630C5CF4600ABA842 /* LaunchScreen.storyboard in Resources */,
+				308A9B2730C5CF4600ABA842 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		26C0002FAB29C3539F7D1CDD /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-4ClimbChariot-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		308A9B3130C5CF4600ABA842 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				308A9B2130C5CF4600ABA842 /* AppDelegate.swift in Sources */,
+				308A9B2230C5CF4600ABA842 /* SceneDelegate.swift in Sources */,
+				308A9B2330C5CF4600ABA842 /* ViewController.swift in Sources */,
+				308A9B2430C5CF4600ABA842 /* ContentView.swift in Sources */,
+				71A2C1033136AB0011990001 /* OnboardingView.swift in Sources */,
+				71A2C1023136AB0011990001 /* SettingsView.swift in Sources */,
+				71A2C1013136AB0011990001 /* AppLinks.swift in Sources */,
+				C4B1100130C5CF4600ABA101 /* OlympusPalette.swift in Sources */,
+				C4B1100230C5CF4600ABA101 /* ScreenChrome.swift in Sources */,
+				C4B1100330C5CF4600ABA101 /* StageCatalog.swift in Sources */,
+				C4B1100430C5CF4600ABA101 /* ProgressStore.swift in Sources */,
+				C4B1100530C5CF4600ABA101 /* HomeView.swift in Sources */,
+				C4B1100630C5CF4600ABA101 /* LoreView.swift in Sources */,
+				C4B1100730C5CF4600ABA101 /* StageMapView.swift in Sources */,
+				C4B1100830C5CF4600ABA101 /* UpgradesView.swift in Sources */,
+				C4B1100930C5CF4600ABA101 /* DriveSession.swift in Sources */,
+				C4B1100A30C5CF4600ABA101 /* TerrainBuilder.swift in Sources */,
+				C4B1100C30C5CF4600ABA101 /* ChariotScene.swift in Sources */,
+				C4B1100D30C5CF4600ABA101 /* GameView.swift in Sources */,
+				C4B1100E30C5CF4600ABA101 /* ChariotArt.swift in Sources */,
+				C4B1101630C5CF4600ABA101 /* TrackArt.swift in Sources */,
+				C4B1100F30C5CF4600ABA101 /* ChariotConfig.swift in Sources */,
+				C4B1101030C5CF4600ABA101 /* BikeSim.swift in Sources */,
+				C4B1101130C5CF4600ABA101 /* BikeConfig.swift in Sources */,
+				C4B1101230C5CF4600ABA101 /* BikeState.swift in Sources */,
+				C4B1101330C5CF4600ABA101 /* Boosts.swift in Sources */,
+				C4B1101430C5CF4600ABA101 /* PedalRamp.swift in Sources */,
+				C4B1101530C5CF4600ABA101 /* SurfaceGrip.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		308A9B1730C5CF4600ABA842 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				308A9B1830C5CF4600ABA842 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		308A9B1930C5CF4600ABA842 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				308A9B1A30C5CF4600ABA842 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		308A9B4330C5CF4600ABA842 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		308A9B4430C5CF4600ABA842 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		308A9B4530C5CF4600ABA842 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E8A4835E950EC0140059857 /* Pods-4ClimbChariot.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = 4ClimbChariot/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Climb Chariot";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.climb.chariot;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		308A9B4630C5CF4600ABA842 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3C8D6F68EB2E819127C0D087 /* Pods-4ClimbChariot.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = 4ClimbChariot/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Climb Chariot";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.climb.chariot;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		308A9B4130C5CF4600ABA842 /* Build configuration list for PBXNativeTarget "4ClimbChariot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				308A9B4530C5CF4600ABA842 /* Debug */,
+				308A9B4630C5CF4600ABA842 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		308A9B4230C5CF4600ABA842 /* Build configuration list for PBXProject "4ClimbChariot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				308A9B4330C5CF4600ABA842 /* Debug */,
+				308A9B4430C5CF4600ABA842 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 308A9B0130C5CF4600ABA842 /* Project object */;
+}
