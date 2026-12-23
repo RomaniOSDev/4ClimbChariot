@@ -14,6 +14,22 @@
 		308A9B2530C5CF4600ABA842 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B1530C5CF4600ABA842 /* Assets.xcassets */; };
 		308A9B2630C5CF4600ABA842 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B1730C5CF4600ABA842 /* LaunchScreen.storyboard */; };
 		308A9B2730C5CF4600ABA842 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B1930C5CF4600ABA842 /* Main.storyboard */; };
+		30F1055230DBA3C800799A25 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 30F1055130DBA3C800799A25 /* GoogleService-Info.plist */; };
+		4C1A000130C5CF4600ABA001 /* SetupResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000130C5CF4600ABA101 /* SetupResolver.swift */; };
+		4C1A000230C5CF4600ABA001 /* LaunchSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000230C5CF4600ABA101 /* LaunchSessionStore.swift */; };
+		4C1A000330C5CF4600ABA001 /* WebDocumentSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000330C5CF4600ABA101 /* WebDocumentSurfaceView.swift */; };
+		4C1A000430C5CF4600ABA001 /* AdjustManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000430C5CF4600ABA101 /* AdjustManager.swift */; };
+		4C1A000530C5CF4600ABA001 /* IntegrationBootstrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000530C5CF4600ABA101 /* IntegrationBootstrap.swift */; };
+		4C1A000630C5CF4600ABA001 /* IntegrationConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000630C5CF4600ABA101 /* IntegrationConfig.swift */; };
+		4C1A000730C5CF4600ABA001 /* IntegrationStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000730C5CF4600ABA101 /* IntegrationStorage.swift */; };
+		4C1A000830C5CF4600ABA001 /* PushManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000830C5CF4600ABA101 /* PushManager.swift */; };
+		4C1A000930C5CF4600ABA001 /* PushNotificationURLRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000930C5CF4600ABA101 /* PushNotificationURLRouter.swift */; };
+		4C1A000A30C5CF4600ABA001 /* AdjustSdk in Frameworks */ = {isa = PBXBuildFile; productRef = 4C1A000A30C5CF4600ABA201 /* AdjustSdk */; };
+		4C1A000B30C5CF4600ABA001 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 4C1A000B30C5CF4600ABA201 /* FirebaseMessaging */; };
+		4C1A000C30C5CF4600ABA001 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4C1A000C30C5CF4600ABA201 /* FirebaseCore */; };
+		4C1A000D30C5CF4600ABA001 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C1A000D30C5CF4600ABA101 /* NotificationService.swift */; };
+		4C1A000E30C5CF4600ABA001 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 4C1A000E30C5CF4600ABA201 /* FirebaseMessaging */; };
+		4C1A000F30C5CF4600ABA001 /* NotificationServiceExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4C1A000F30C5CF4600ABA101 /* NotificationServiceExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		71A2C1013136AB0011990001 /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A2C0013136AB0011990001 /* AppLinks.swift */; };
 		71A2C1023136AB0011990001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A2C0023136AB0011990001 /* SettingsView.swift */; };
 		71A2C1033136AB0011990001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71A2C0033136AB0011990001 /* OnboardingView.swift */; };
@@ -40,6 +56,30 @@
 		C4B1101630C5CF4600ABA101 /* TrackArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B1001630C5CF4600ABA101 /* TrackArt.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		4C1A001E30C5CF4600ABA001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 308A9B0130C5CF4600ABA842 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C1A001830C5CF4600ABA001;
+			remoteInfo = NotificationServiceExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4C1A001630C5CF4600ABA001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4C1A000F30C5CF4600ABA001 /* NotificationServiceExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		308A9B0A30C5CF4600ABA842 /* 4ClimbChariot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 4ClimbChariot.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		308A9B1130C5CF4600ABA842 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -50,7 +90,21 @@
 		308A9B1630C5CF4600ABA842 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		308A9B1830C5CF4600ABA842 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		308A9B1A30C5CF4600ABA842 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		30F1055130DBA3C800799A25 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		3C8D6F68EB2E819127C0D087 /* Pods-4ClimbChariot.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-4ClimbChariot.release.xcconfig"; path = "Target Support Files/Pods-4ClimbChariot/Pods-4ClimbChariot.release.xcconfig"; sourceTree = "<group>"; };
+		4C1A000130C5CF4600ABA101 /* SetupResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupResolver.swift; sourceTree = "<group>"; };
+		4C1A000230C5CF4600ABA101 /* LaunchSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSessionStore.swift; sourceTree = "<group>"; };
+		4C1A000330C5CF4600ABA101 /* WebDocumentSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebDocumentSurfaceView.swift; sourceTree = "<group>"; };
+		4C1A000430C5CF4600ABA101 /* AdjustManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdjustManager.swift; sourceTree = "<group>"; };
+		4C1A000530C5CF4600ABA101 /* IntegrationBootstrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntegrationBootstrap.swift; sourceTree = "<group>"; };
+		4C1A000630C5CF4600ABA101 /* IntegrationConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntegrationConfig.swift; sourceTree = "<group>"; };
+		4C1A000730C5CF4600ABA101 /* IntegrationStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntegrationStorage.swift; sourceTree = "<group>"; };
+		4C1A000830C5CF4600ABA101 /* PushManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushManager.swift; sourceTree = "<group>"; };
+		4C1A000930C5CF4600ABA101 /* PushNotificationURLRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushNotificationURLRouter.swift; sourceTree = "<group>"; };
+		4C1A000D30C5CF4600ABA101 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		4C1A000F30C5CF4600ABA101 /* NotificationServiceExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotificationServiceExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C1A001030C5CF4600ABA101 /* 4ClimbChariot.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = 4ClimbChariot.entitlements; sourceTree = "<group>"; };
+		4C1A001130C5CF4600ABA101 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		5E8A4835E950EC0140059857 /* Pods-4ClimbChariot.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-4ClimbChariot.debug.xcconfig"; path = "Target Support Files/Pods-4ClimbChariot/Pods-4ClimbChariot.debug.xcconfig"; sourceTree = "<group>"; };
 		71A2C0013136AB0011990001 /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
 		71A2C0023136AB0011990001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
@@ -83,6 +137,17 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4C1A000A30C5CF4600ABA001 /* AdjustSdk in Frameworks */,
+				4C1A000B30C5CF4600ABA001 /* FirebaseMessaging in Frameworks */,
+				4C1A000C30C5CF4600ABA001 /* FirebaseCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C1A001230C5CF4600ABA001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C1A000E30C5CF4600ABA001 /* FirebaseMessaging in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -93,6 +158,7 @@
 			isa = PBXGroup;
 			children = (
 				308A9B0330C5CF4600ABA842 /* 4ClimbChariot */,
+				4C1A001530C5CF4600ABA301 /* NotificationServiceExtension */,
 				308A9B0430C5CF4600ABA842 /* Frameworks */,
 				308A9B0530C5CF4600ABA842 /* Products */,
 				A9437F35A73977AB7994D761 /* Pods */,
@@ -106,6 +172,8 @@
 				C4B1200230C5CF4600ABA101 /* Design */,
 				C4B1200330C5CF4600ABA101 /* Domain */,
 				C4B1200430C5CF4600ABA101 /* Features */,
+				4C1A001330C5CF4600ABA301 /* setup */,
+				4C1A001430C5CF4600ABA301 /* Integration */,
 				308A9B1130C5CF4600ABA842 /* AppDelegate.swift */,
 				308A9B1230C5CF4600ABA842 /* SceneDelegate.swift */,
 				308A9B1330C5CF4600ABA842 /* ViewController.swift */,
@@ -113,6 +181,8 @@
 				308A9B1730C5CF4600ABA842 /* LaunchScreen.storyboard */,
 				308A9B1930C5CF4600ABA842 /* Main.storyboard */,
 				308A9B1630C5CF4600ABA842 /* Info.plist */,
+				30F1055130DBA3C800799A25 /* GoogleService-Info.plist */,
+				4C1A001030C5CF4600ABA101 /* 4ClimbChariot.entitlements */,
 			);
 			path = 4ClimbChariot;
 			sourceTree = "<group>";
@@ -128,8 +198,41 @@
 			isa = PBXGroup;
 			children = (
 				308A9B0A30C5CF4600ABA842 /* 4ClimbChariot.app */,
+				4C1A000F30C5CF4600ABA101 /* NotificationServiceExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		4C1A001330C5CF4600ABA301 /* setup */ = {
+			isa = PBXGroup;
+			children = (
+				4C1A000130C5CF4600ABA101 /* SetupResolver.swift */,
+				4C1A000230C5CF4600ABA101 /* LaunchSessionStore.swift */,
+				4C1A000330C5CF4600ABA101 /* WebDocumentSurfaceView.swift */,
+			);
+			path = setup;
+			sourceTree = "<group>";
+		};
+		4C1A001430C5CF4600ABA301 /* Integration */ = {
+			isa = PBXGroup;
+			children = (
+				4C1A000430C5CF4600ABA101 /* AdjustManager.swift */,
+				4C1A000530C5CF4600ABA101 /* IntegrationBootstrap.swift */,
+				4C1A000630C5CF4600ABA101 /* IntegrationConfig.swift */,
+				4C1A000730C5CF4600ABA101 /* IntegrationStorage.swift */,
+				4C1A000830C5CF4600ABA101 /* PushManager.swift */,
+				4C1A000930C5CF4600ABA101 /* PushNotificationURLRouter.swift */,
+			);
+			path = Integration;
+			sourceTree = "<group>";
+		};
+		4C1A001530C5CF4600ABA301 /* NotificationServiceExtension */ = {
+			isa = PBXGroup;
+			children = (
+				4C1A000D30C5CF4600ABA101 /* NotificationService.swift */,
+				4C1A001130C5CF4600ABA101 /* Info.plist */,
+			);
+			path = NotificationServiceExtension;
 			sourceTree = "<group>";
 		};
 		A9437F35A73977AB7994D761 /* Pods */ = {
@@ -253,15 +356,42 @@
 				308A9B3130C5CF4600ABA842 /* Sources */,
 				308A9B3230C5CF4600ABA842 /* Frameworks */,
 				308A9B3330C5CF4600ABA842 /* Resources */,
+				4C1A001630C5CF4600ABA001 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C1A001730C5CF4600ABA001 /* PBXTargetDependency */,
+			);
+			name = 4ClimbChariot;
+			packageProductDependencies = (
+				4C1A000A30C5CF4600ABA201 /* AdjustSdk */,
+				4C1A000B30C5CF4600ABA201 /* FirebaseMessaging */,
+				4C1A000C30C5CF4600ABA201 /* FirebaseCore */,
+			);
+			productName = 4ClimbChariot;
+			productReference = 308A9B0A30C5CF4600ABA842 /* 4ClimbChariot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4C1A001830C5CF4600ABA001 /* NotificationServiceExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C1A001930C5CF4600ABA001 /* Build configuration list for PBXNativeTarget "NotificationServiceExtension" */;
+			buildPhases = (
+				4C1A001A30C5CF4600ABA001 /* Sources */,
+				4C1A001230C5CF4600ABA001 /* Frameworks */,
+				4C1A001B30C5CF4600ABA001 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = 4ClimbChariot;
-			productName = 4ClimbChariot;
-			productReference = 308A9B0A30C5CF4600ABA842 /* 4ClimbChariot.app */;
-			productType = "com.apple.product-type.application";
+			name = NotificationServiceExtension;
+			packageProductDependencies = (
+				4C1A000E30C5CF4600ABA201 /* FirebaseMessaging */,
+			);
+			productName = NotificationServiceExtension;
+			productReference = 4C1A000F30C5CF4600ABA101 /* NotificationServiceExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -275,6 +405,14 @@
 				TargetAttributes = {
 					308A9B0930C5CF4600ABA842 = {
 						CreatedOnToolsVersion = 15.0;
+						SystemCapabilities = {
+							com.apple.Push = {
+								enabled = 1;
+							};
+						};
+					};
+					4C1A001830C5CF4600ABA001 = {
+						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
@@ -287,11 +425,16 @@
 				Base,
 			);
 			mainGroup = 308A9B0230C5CF4600ABA842;
+			packageReferences = (
+				4C1A001C30C5CF4600ABA201 /* XCRemoteSwiftPackageReference "ios_sdk" */,
+				4C1A001D30C5CF4600ABA201 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			productRefGroup = 308A9B0530C5CF4600ABA842 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				308A9B0930C5CF4600ABA842 /* 4ClimbChariot */,
+				4C1A001830C5CF4600ABA001 /* NotificationServiceExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -302,8 +445,16 @@
 			buildActionMask = 2147483647;
 			files = (
 				308A9B2530C5CF4600ABA842 /* Assets.xcassets in Resources */,
+				30F1055230DBA3C800799A25 /* GoogleService-Info.plist in Resources */,
 				308A9B2630C5CF4600ABA842 /* LaunchScreen.storyboard in Resources */,
 				308A9B2730C5CF4600ABA842 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C1A001B30C5CF4600ABA001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -367,10 +518,35 @@
 				C4B1101330C5CF4600ABA101 /* Boosts.swift in Sources */,
 				C4B1101430C5CF4600ABA101 /* PedalRamp.swift in Sources */,
 				C4B1101530C5CF4600ABA101 /* SurfaceGrip.swift in Sources */,
+				4C1A000130C5CF4600ABA001 /* SetupResolver.swift in Sources */,
+				4C1A000230C5CF4600ABA001 /* LaunchSessionStore.swift in Sources */,
+				4C1A000330C5CF4600ABA001 /* WebDocumentSurfaceView.swift in Sources */,
+				4C1A000430C5CF4600ABA001 /* AdjustManager.swift in Sources */,
+				4C1A000530C5CF4600ABA001 /* IntegrationBootstrap.swift in Sources */,
+				4C1A000630C5CF4600ABA001 /* IntegrationConfig.swift in Sources */,
+				4C1A000730C5CF4600ABA001 /* IntegrationStorage.swift in Sources */,
+				4C1A000830C5CF4600ABA001 /* PushManager.swift in Sources */,
+				4C1A000930C5CF4600ABA001 /* PushNotificationURLRouter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C1A001A30C5CF4600ABA001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C1A000D30C5CF4600ABA001 /* NotificationService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4C1A001730C5CF4600ABA001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4C1A001830C5CF4600ABA001 /* NotificationServiceExtension */;
+			targetProxy = 4C1A001E30C5CF4600ABA001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		308A9B1730C5CF4600ABA842 /* LaunchScreen.storyboard */ = {
@@ -517,6 +693,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = 4ClimbChariot/4ClimbChariot.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -525,14 +702,14 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationPortrait";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.climb.chariot;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -555,6 +732,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = 4ClimbChariot/4ClimbChariot.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -563,14 +741,14 @@
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationPortrait";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.climb.chariot;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -582,6 +760,64 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4C1A001F30C5CF4600ABA001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.climb.chariot.NotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4C1A002030C5CF4600ABA001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NotificationServiceExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NotificationServiceExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.climb.chariot.NotificationServiceExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -608,7 +844,58 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		4C1A001930C5CF4600ABA001 /* Build configuration list for PBXNativeTarget "NotificationServiceExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C1A001F30C5CF4600ABA001 /* Debug */,
+				4C1A002030C5CF4600ABA001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4C1A001C30C5CF4600ABA201 /* XCRemoteSwiftPackageReference "ios_sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/adjust/ios_sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+		4C1A001D30C5CF4600ABA201 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4C1A000A30C5CF4600ABA201 /* AdjustSdk */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C1A001C30C5CF4600ABA201 /* XCRemoteSwiftPackageReference "ios_sdk" */;
+			productName = AdjustSdk;
+		};
+		4C1A000B30C5CF4600ABA201 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C1A001D30C5CF4600ABA201 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		4C1A000C30C5CF4600ABA201 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C1A001D30C5CF4600ABA201 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		4C1A000E30C5CF4600ABA201 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4C1A001D30C5CF4600ABA201 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 308A9B0130C5CF4600ABA842 /* Project object */;
 }
